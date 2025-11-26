@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hamna Studio | Premium Fashion</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Hamna <span>Studio.</span></div>
+        <ul class="nav-links">
+            <li><a href="#" class="active">Home</a></li>
+            <li><a href="#shop">Shop</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-icons">
+            <i class="fas fa-search"></i>
+            <i class="fas fa-user" onclick="openLogin()" title="Login"></i>
+            <i class="fas fa-shopping-cart" onclick="showCart()" title="Cart"></i>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Rang Aapki Shakhsiyat Ke</h1>
+            <p>Hamna Studio laye hain aapke liye behtareen designers suit collection.</p>
+            <button class="btn-primary">Shop Now</button>
+        </div>
+    </section>
+<section id="shop" class="products">
+        <h2 class="section-title">Trending Collections</h2>
+
+        <div class="filter-container">
+            <button class="filter-btn active" onclick="filterSelection('all')">All Show</button>
+            <button class="filter-btn" onclick="filterSelection('maxi')">Maxi Dresses</button>
+            <button class="filter-btn" onclick="filterSelection('kurti')">Kurtis</button>
+            <button class="filter-btn" onclick="filterSelection('top')">Tops</button>
+        </div>
+        <div class="product-container">
+            
+            <div class="product-card column" data-category="maxi">
+                <div class="badge">New</div>
+                <div class="image-placeholder" style="background: linear-gradient(to top right, #ff9a9e 0%, #fecfef 100%);">💃</div> 
+                <h3>Floral Summer Maxi</h3>
+                <p>Rs. 3,500</p>
+                <button class="btn-cart" onclick="addToCart('Floral Maxi')">Add to Cart</button>
+            </div>
+            
+            <div class="product-card column" data-category="maxi">
+                <div class="image-placeholder" style="background: linear-gradient(to top right, #fddb92 0%, #d1fdff 100%);">👑</div>
+                <h3>Golden Evening Gown</h3>
+                <p>Rs. 6,800</p>
+                <button class="btn-cart" onclick="addToCart('Golden Gown')">Add to Cart</button>
+            </div>
+            
+            <div class="product-card column" data-category="maxi">
+                <div class="badge">-20%</div>
+                <div class="image-placeholder" style="background: linear-gradient(to top right, #a18cd1 0%, #fbc2eb 100%);">🌹</div>
+                <h3>Crimson Velvet Maxi</h3>
+                <p>Rs. 5,200</p>
+                <button class="btn-cart" onclick="addToCart('Velvet Maxi')">Add to Cart</button>
+            </div>
+
+            <div class="product-card column" data-category="maxi">
+                <div class="image-placeholder" style="background: linear-gradient(to top right, #84fab0 0%, #8fd3f4 100%);">☀️</div>
+                <h3>Bohemian Style Dress</h3>
+                <p>Rs. 4,100</p>
+                <button class="btn-cart" onclick="addToCart('Bohemian Dress')">Add to Cart</button>
+            </div>
+            
+            <div class="product-card column" data-category="maxi">
+                <div class="badge">Limited</div>
+                <div class="image-placeholder" style="background: linear-gradient(to top right, #2c3e50 0%, #34495e 100%); color: white;">🖤</div>
+                <h3>Formal Black Maxi</h3>
+                <p>Rs. 7,500</p>
+                <button class="btn-cart" onclick="addToCart('Black Maxi')">Add to Cart</button>
+            </div>
+
+            <div class="product-card column" data-category="kurti">
+                <div class="image-placeholder" style="background: #a18cd1;">👘</div>
+                <h3>Luxury Silk Kurti</h3>
+                <p>Rs. 4,200</p>
+                <button class="btn-cart" onclick="addToCart('Silk Kurti')">Add to Cart</button>
+            </div>
+
+            <div class="product-card column" data-category="kurti">
+                <div class="image-placeholder" style="background: #e6e9f0;">🥻</div>
+                <h3>Cotton Daily Kurti</h3>
+                <p>Rs. 1,900</p>
+                <button class="btn-cart" onclick="addToCart('Cotton Kurti')">Add to Cart</button>
+            </div>
+            
+            <div class="product-card column" data-category="top">
+                <div class="badge">-10%</div>
+                <div class="image-placeholder" style="background: #fad0c4;">👚</div>
+                <h3>Casual Top</h3>
+                <p>Rs. 1,800</p>
+                <button class="btn-cart" onclick="addToCart('Casual Top')">Add to Cart</button>
+            </div>
+            
+            <div class="product-card column" data-category="top">
+                <div class="image-placeholder" style="background: #a8c0ff;">👔</div>
+                <h3>Stripe Polo Shirt</h3>
+                <p>Rs. 2,500</p>
+                <button class="btn-cart" onclick="addToCart('Polo Shirt')">Add to Cart</button>
+            </div>
+
+        </div>
+
+            
+            <div class="product-card column" data-category="kurti">
+                <div class="image-placeholder" style="background: #a18cd1;">👘</div>
+                <h3>Luxury Silk Kurti</h3>
+                <p>Rs. 4,200</p>
+                <button class="btn-cart" onclick="addToCart('Silk Kurti')">Add to Cart</button>
+            </div>
+
+            <div class="product-card column" data-category="top">
+                <div class="badge">-10%</div>
+                <div class="image-placeholder" style="background: #fad0c4;">👚</div>
+                <h3>Casual Top</h3>
+                <p>Rs. 1,800</p>
+                <button class="btn-cart" onclick="addToCart('Casual Top')">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+    >
+                <div class="badge">New</div>
+                <div class="image-placeholder" style="background: #ff9a9e;">👗</div>
+                <h3>Floral Summer Maxi</h3>
+                
+
+    <section class="newsletter">
+        <h2>Subscribe to Hamna Studio</h2>
+        <p>Nayi collection aur discounts ki updates ke liye apna email likhein.</p>
+        <div class="email-box">
+            <input type="email" id="emailInput" placeholder="Apna Email Darj Karein...">
+            <button onclick="subscribeUser()">Subscribe</button>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Hamna Studio. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
